@@ -1,0 +1,50 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1a729ba16f9bf496baf677"
+    },
+    "name": "Food",
+    "subCategories": [
+      "Groceries",
+      "Eating out",
+      "Chai and snacks"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729ba16f9bf496baf678"
+    },
+    "name": "Travel",
+    "subCategories": [
+      "Auto fare",
+      "Bus",
+      "Train"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729ba16f9bf496baf679"
+    },
+    "name": "Study",
+    "subCategories": [
+      "Books",
+      "Tuition",
+      "Stationery"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729ba16f9bf496baf67a"
+    },
+    "name": "Bills",
+    "subCategories": [
+      "Mobile recharge",
+      "Electricity",
+      "Internet"
+    ],
+    "__v": 0
+  }
+]

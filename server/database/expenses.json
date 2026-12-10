@@ -1,0 +1,286 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf67c"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Weekly groceries",
+    "date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "paymentMode": "UPI",
+    "categories": [
+      "Food"
+    ],
+    "subCategories": [
+      "Groceries"
+    ],
+    "items": [
+      {
+        "name": "Rice (5 kg)",
+        "amount": 450,
+        "quantity": 1
+      },
+      {
+        "name": "Vegetables",
+        "amount": 220,
+        "quantity": 2
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.657Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.657Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf67d"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Auto fare to college",
+    "date": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "paymentMode": "Cash",
+    "categories": [
+      "Travel"
+    ],
+    "subCategories": [
+      "Auto fare"
+    ],
+    "items": [
+      {
+        "name": "Auto (both ways)",
+        "amount": 80,
+        "quantity": 2
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.658Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.658Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf67e"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Mobile recharge",
+    "date": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "paymentMode": "UPI",
+    "categories": [
+      "Bills"
+    ],
+    "subCategories": [
+      "Mobile recharge"
+    ],
+    "items": [
+      {
+        "name": "28 day plan",
+        "amount": 299,
+        "quantity": 1
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.658Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.658Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf67f"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Notebook and pens",
+    "date": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "paymentMode": "Cash",
+    "categories": [
+      "Study"
+    ],
+    "subCategories": [
+      "Stationery"
+    ],
+    "items": [
+      {
+        "name": "Notebook",
+        "amount": 95,
+        "quantity": 1
+      },
+      {
+        "name": "Pens (pack of 5)",
+        "amount": 50,
+        "quantity": 1
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf680"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Chai and snacks",
+    "date": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "paymentMode": "Cash",
+    "categories": [
+      "Food"
+    ],
+    "subCategories": [
+      "Chai and snacks"
+    ],
+    "items": [
+      {
+        "name": "Chai",
+        "amount": 40,
+        "quantity": 2
+      },
+      {
+        "name": "Samosa",
+        "amount": 20,
+        "quantity": 1
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf681"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Dinner with friends",
+    "date": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "paymentMode": "UPI",
+    "categories": [
+      "Food"
+    ],
+    "subCategories": [
+      "Eating out"
+    ],
+    "items": [
+      {
+        "name": "Thali",
+        "amount": 180,
+        "quantity": 2
+      },
+      {
+        "name": "Cold drinks",
+        "amount": 60,
+        "quantity": 2
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf682"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Tuition fee",
+    "date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "paymentMode": "Net banking",
+    "categories": [
+      "Study"
+    ],
+    "subCategories": [
+      "Tuition"
+    ],
+    "items": [
+      {
+        "name": "Monthly fee",
+        "amount": 1500,
+        "quantity": 1
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf683"
+    },
+    "userId": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "title": "Electricity bill",
+    "date": {
+      "$date": "2026-11-28T00:00:00Z"
+    },
+    "paymentMode": "UPI",
+    "categories": [
+      "Bills"
+    ],
+    "subCategories": [
+      "Electricity"
+    ],
+    "items": [
+      {
+        "name": "November bill",
+        "amount": 620,
+        "quantity": 1
+      }
+    ],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.659Z"
+    }
+  }
+]

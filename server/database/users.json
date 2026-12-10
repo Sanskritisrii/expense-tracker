@@ -1,0 +1,17 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1a729da16f9bf496baf67b"
+    },
+    "username": "demo_user",
+    "passwordHash": "$2b$10$o7386hhsNSbC0DYIBDjbMuUDAzc1ng1/JnE9nLph.bkxAdjh9Ojbu",
+    "name": "Demo User",
+    "createdAt": {
+      "$date": "2026-12-10T09:36:29.580Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T09:36:29.580Z"
+    },
+    "__v": 0
+  }
+]
